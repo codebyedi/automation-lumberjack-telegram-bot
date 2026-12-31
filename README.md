@@ -22,6 +22,70 @@ game's code or network traffic.
 - **Turbo mode (experimental):** remembers upcoming branches and adapts its speed to the time bar
 - Emergency stop with `ESC`
 
+
+<!-- ================= VIDEO SHOWCASE ================= -->
+
+<h2 align="center">🎬 Project Showcase</h2>
+
+<p align="center">
+  <b>See the automation in action.</b><br>
+  Watch how computer vision detects branches and controls the game automatically.
+</p>
+
+<table align="center" width="100%">
+<tr>
+<td align="center" bgcolor="#240D12">
+
+<br>
+
+<img src="assets/logo.png" width="90" alt="CodeByEdi Logo">
+
+<h1>
+  <font color="#FF3344">🪓 LUMBERJACK BOT</font>
+</h1>
+
+<p>
+  <b>CODEBYEDI</b> · PROJECT DEMONSTRATION
+</p>
+
+<img src="https://img.shields.io/badge/PROJECT-DEMO-FF3344?style=for-the-badge&logo=youtube&logoColor=white" />
+
+<br><br>
+
+<a href="https://www.youtube.com/watch?v=YOUR_VIDEO_ID">
+  <img
+    src="https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg"
+    width="85%"
+    alt="Watch LumberJack Bot Demo"
+  />
+</a>
+
+<br><br>
+
+<a href="https://www.youtube.com/watch?v=YOUR_VIDEO_ID">
+  <img src="https://img.shields.io/badge/▶_WATCH_FULL_DEMO-FF0033?style=for-the-badge&logo=youtube&logoColor=white" />
+</a>
+
+<br><br>
+
+<sub>
+  COMPUTER VISION · SMART AUTOMATION · PYTHON
+</sub>
+
+<br><br>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <sub>
+    ✦ BUILT WITH PYTHON · POWERED BY OPENCV ✦
+  </sub>
+</p>
+
+<!-- =============== END SHOWCASE =============== -->
+
 ## Requirements
 
 - Windows 10/11 (the only platform it has been used on)
