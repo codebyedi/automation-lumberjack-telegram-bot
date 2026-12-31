@@ -4,7 +4,7 @@
 
 # LumberJack Telegram Bot
 
-[![tests](https://github.com/CodeByEdi/lumberjack-telegram-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/CodeByEdi/lumberjack-telegram-bot/actions/workflows/tests.yml)
+[![tests](https://github.com/CodeByEdi/automation-lumberjack-telegram-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/CodeByEdi/automation-lumberjack-telegram-bot/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -31,8 +31,8 @@ game's code or network traffic.
 ## Installation
 
 ```bash
-git clone https://github.com/CodeByEdi/lumberjack-telegram-bot.git
-cd lumberjack-telegram-bot
+git clone https://github.com/CodeByEdi/automation-lumberjack-telegram-bot.git
+cd automation-lumberjack-telegram-bot
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
