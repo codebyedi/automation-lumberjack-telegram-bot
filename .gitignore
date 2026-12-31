@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.idea/
+.vscode/
+# recordings and captures may contain private chats
+*.mp4
+*.mkv
+captures/
