@@ -11,7 +11,7 @@
 </div>
 
 ```bash
-git clone https://github.com/CodeByEdi/lumberjack-telegram-bot.git
+git clone https://github.com/CodeByEdi/automation-lumberjack-telegram-bot.git
 cd lumberjack-telegram-bot
 pip install -r requirements.txt
 ```
